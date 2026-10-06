@@ -62,6 +62,6 @@ window.CONTENT = {
      Пока телеграм пустой, кнопки ведут в раздел контактов        */
   link_telegram:  "https://t.me/elisbat23",
   link_instagram: "https://www.instagram.com/elgina_usa/",
-  link_mbank:     ""
+  link_mbank:     "https://t.me/elisbat23"
 
 };
