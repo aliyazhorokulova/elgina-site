@@ -1,286 +1,265 @@
 <!doctype html>
+<html lang="ru">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Эльгина — визовый специалист</title>
+<title>Эльгина — визовый специалист в Чикаго</title>
+<meta name="description" content="Визы в США, Европу и Азию, сопровождение победителей грин-карты, гражданство США. Все сборы известны заранее.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Prata&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#EFEDE8; --card:#F7F6F2; --ink:#16171A; --body:#4B4841; --muted:#847E73;
-  --amber:#D9A227; --amber-ink:#1B1710; --amber-soft:#F5E9CE; --line:#DEDACF;
-  --r-btn:999px; --r-card:16px;
+  --bg:#F4F6F9; --card:#FFFFFF; --ink:#0E1A2B; --body:#3A4658; --muted:#5A6577;
+  --line:#E2E8F0; --line2:#CBD5E1; --soft:#E7EBF1;
+  --accent:#1D4ED8; --accent-hover:#1E40AF; --accent-soft:#E6EDFB; --accent-ink:#1E3A8A;
+  --fee-bg:#FFF5E8; --fee-ink:#6B3A00; --ok:#15803D;
+  --r:16px; --r-btn:12px;
 }
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);
-  font-family:"Onest",system-ui,-apple-system,sans-serif;font-size:16px;line-height:1.5;
-  -webkit-font-smoothing:antialiased;padding-bottom:78px}
-img{display:block;max-width:100%} a{color:inherit}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-.narrow{max-width:760px;margin:0 auto}
-html.js .rv{opacity:0;transform:translateY(16px)}
-html.js .rv.in{opacity:1;transform:none;transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.3,1)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Onest",system-ui,-apple-system,sans-serif;
+  font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;padding-bottom:84px}
+img{display:block;max-width:100%}
+a{color:inherit}
+[hidden]{display:none!important}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.narrow{max-width:780px;margin:0 auto}
+section{padding:56px 0;scroll-margin-top:70px}
+.white{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+html.js .rv{opacity:0;transform:translateY(14px)}
+html.js .rv.in{opacity:1;transform:none;transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.3,1)}
 
-.nav{position:sticky;top:0;z-index:40;background:rgba(239,237,232,.93);
-  backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:62px;gap:14px}
-.mark{font-family:"Prata",serif;font-size:17px;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap}
-.nav ul{display:none;gap:24px;list-style:none;margin:0;padding:0;font-size:14px;color:var(--muted)}
-.nav ul a{text-decoration:none} .nav ul a:hover{color:var(--ink)}
-.navsoc{display:flex;gap:8px;align-items:center}
-.iconbtn{width:38px;height:38px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;
-  border:1.5px solid #D5CFC2;color:var(--ink);text-decoration:none;transition:.15s}
-.iconbtn:hover{background:var(--amber);border-color:var(--amber);color:var(--amber-ink)}
-.nav .btn{padding:9px 18px;font-size:13.5px;display:none}
+/* type */
+.kicker{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+h1{font-size:clamp(34px,6vw,58px);line-height:1.06;letter-spacing:-.03em;font-weight:700;margin:0 0 20px}
+h2{font-size:clamp(28px,4.2vw,40px);line-height:1.15;letter-spacing:-.02em;font-weight:700;margin:0 0 10px}
+h3{margin:0}
+.sec-lead{color:var(--body);font-size:17px;margin:0 0 32px;max-width:60ch}
 
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;
-  padding:15px 28px;border-radius:var(--r-btn);background:var(--amber);color:var(--amber-ink);
-  text-decoration:none;font-weight:600;font-size:15px;border:0;cursor:pointer;
-  transition:transform .15s ease,background .15s ease}
-.btn:hover{background:#C9930F;transform:translateY(-1px)}
-.btn:focus-visible{outline:3px solid #B58A2A;outline-offset:3px}
-.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid #CFC9BC}
-.btn.ghost:hover{background:#E7E3D9}
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;
+  padding:14px 24px;border-radius:var(--r-btn);background:var(--accent);color:#fff;text-decoration:none;
+  font-weight:600;font-size:16px;border:0;cursor:pointer;font-family:inherit;transition:background .15s,transform .15s}
+.btn:hover{background:var(--accent-hover);transform:translateY(-1px)}
+.btn:focus-visible,.tab:focus-visible,.seg button:focus-visible,.acc summary:focus-visible{outline:3px solid #93B4F5;outline-offset:3px}
+.btn.ghost{background:#fff;color:var(--ink);border:1px solid var(--line2)}
+.btn.ghost:hover{background:var(--soft)}
+.btn.dark{background:var(--ink)}
+.btn.dark:hover{background:#1C2B42}
+.btn.light{background:#fff;color:var(--ink)}
+.btn.light:hover{background:#E5EBF3}
 .btn.wide{width:100%}
 
-.hero{padding:40px 0 28px;text-align:center}
-.eyebrow{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:0 0 18px}
-h1{font-family:"Prata",serif;font-weight:400;font-size:clamp(30px,7.6vw,52px);line-height:1.22;margin:0 0 20px}
-h1 em{font-style:normal;border-bottom:3px solid var(--amber);padding-bottom:2px}
-.lead{font-size:16.5px;color:var(--body);margin:0 auto 26px;max-width:52ch}
-.microline{margin:14px 0 0;font-size:12.5px;color:var(--muted)}
+/* nav */
+.nav{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px;gap:16px}
+.mark{display:flex;flex-direction:column;line-height:1.15;text-decoration:none}
+.mark b{font-size:19px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.mark span{font-size:12px;color:var(--muted)}
+.nav ul{display:none;gap:24px;list-style:none;margin:0;padding:0;font-size:15px;font-weight:500}
+.nav ul a{text-decoration:none} .nav ul a:hover{color:var(--accent)}
+.navright{display:flex;gap:8px;align-items:center}
+.iconbtn{width:42px;height:42px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;
+  border:1px solid var(--line2);color:var(--ink);text-decoration:none;transition:.15s}
+.iconbtn:hover{background:var(--ink);border-color:var(--ink);color:#fff}
+.nav .btn{display:none;min-height:42px;padding:10px 18px;font-size:15px}
+
+/* hero */
+.hero{padding:36px 0 48px}
+.hero .wrap{display:grid;gap:36px;align-items:center}
+.pill{display:inline-block;background:var(--accent-soft);color:var(--accent-ink);font-size:14px;font-weight:600;
+  padding:6px 13px;border-radius:999px;margin-bottom:18px}
+.lead{font-size:18px;color:var(--body);margin:0 0 26px;max-width:54ch}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:30px;padding-top:22px;border-top:1px solid #DDE3EB;max-width:620px}
+.stat b{display:block;font-size:28px;line-height:1.1;font-weight:700}
+.stat span{display:block;font-size:13.5px;color:var(--muted);margin-top:4px}
 .heroshot{position:relative}
-.heroshot .main{width:100%;object-fit:cover;aspect-ratio:4/5;object-position:center 42%}
-.heroshot .inset{display:none}
+.heroshot .main{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 40%;border-radius:22px}
+.badge{position:absolute;left:14px;bottom:14px;background:#fff;border-radius:14px;padding:12px 16px;
+  box-shadow:0 10px 30px rgba(14,26,43,.14);display:flex;gap:12px;align-items:center}
+.badge b{display:block;font-size:15px} .badge span{display:block;font-size:13px;color:var(--muted)}
 
-.strip{padding:26px 0 6px}
-.strip .lbl{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);
-  margin:0 auto 14px;padding:0 20px;max-width:1080px}
-.rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;
-  padding:0 20px 6px;scrollbar-width:none}
-.rail::-webkit-scrollbar{display:none}
-.rail figure{margin:0;flex:none;width:196px;scroll-snap-align:start;background:#FBFAF7;
-  padding:9px 9px 0;border:1px solid #E3DFD4;border-radius:4px}
-.rail img{width:100%;height:230px;object-fit:cover;border-radius:2px}
-.rail figcaption{font-size:12px;color:var(--muted);padding:9px 1px 11px}
+/* steps */
+.steps{display:grid;gap:14px}
+.step{background:var(--bg);border-radius:var(--r);padding:22px;display:flex;flex-direction:column;gap:9px}
+.num{width:36px;height:36px;border-radius:50%;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700}
+.step h3{font-size:18.5px}
+.step p{margin:0;color:var(--body)}
 
-.shots{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 20px 8px;scrollbar-width:none}
+/* services */
+.svc-head{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:flex-end;margin-bottom:22px}
+.svc-head .sec-lead{margin:0}
+.seg{display:inline-flex;background:var(--soft);padding:4px;border-radius:12px;max-width:100%}
+.seg button{font:inherit;font-size:15px;font-weight:600;padding:10px 16px;border-radius:9px;border:0;cursor:pointer;
+  background:transparent;color:var(--body);min-height:44px}
+.seg button[aria-pressed="true"]{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(14,26,43,.15)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.tab{font:inherit;font-size:15px;font-weight:600;padding:10px 17px;border-radius:999px;cursor:pointer;min-height:44px;
+  background:#fff;color:var(--ink);border:1px solid var(--line2)}
+.tab:hover{border-color:var(--ink)}
+.tab[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.note{background:var(--accent-soft);color:var(--accent-ink);padding:14px 18px;border-radius:12px;font-size:15px;margin:0 0 20px}
+.consult{background:var(--ink);color:#fff;border-radius:18px;padding:22px 24px;display:flex;flex-wrap:wrap;gap:18px;
+  align-items:center;justify-content:space-between;margin-bottom:20px}
+.consult h3{font-size:19px}
+.consult p{margin:4px 0 0;color:#C9D3E1;font-size:15px}
+.consult .right{display:flex;align-items:center;gap:18px}
+.consult .price{font-size:28px;font-weight:700}
+.grid{display:grid;gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:16px}
+.card-top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.ctag{display:block;font-size:12.5px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.07em;margin-bottom:6px}
+.card h3{font-size:20px;line-height:1.25}
+.cprice{font-size:26px;font-weight:700;white-space:nowrap}
+.checks{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+.checks li{position:relative;padding-left:28px;font-size:15px;line-height:1.45;color:#2A3546}
+.checks li::before{content:"";position:absolute;left:0;top:2px;width:18px;height:18px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2315803D' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6L9 17l-5-5'/%3E%3C/svg%3E") no-repeat center/contain}
+.fees{background:var(--fee-bg);color:var(--fee-ink);border-radius:12px;padding:12px 14px;font-size:14px;line-height:1.45}
+.fees b{display:block;margin-bottom:2px}
+.info{background:var(--accent-soft);color:var(--accent-ink);border-radius:12px;padding:12px 14px;font-size:14px;line-height:1.45}
+.card .btn{margin-top:auto}
+.empty{background:#fff;border:1px dashed var(--line2);border-radius:18px;padding:28px;text-align:center;color:var(--body)}
+.linkbtn{background:none;border:0;color:var(--accent);font:inherit;font-weight:600;cursor:pointer;padding:0;text-decoration:underline}
+.band{margin-top:20px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 24px;
+  display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+.band h3{font-size:18px} .band p{margin:4px 0 0;color:var(--muted);font-size:15px}
+.legal{margin:18px 0 0;font-size:14px;color:var(--muted);line-height:1.55}
+
+/* reviews */
+.shots{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 20px 10px;scrollbar-width:none;max-width:1180px;margin:0 auto}
 .shots::-webkit-scrollbar{display:none}
-.shots figure{margin:0;flex:none;width:218px;scroll-snap-align:start}
-.shots img{width:100%;height:330px;object-fit:cover;object-position:top;border-radius:12px;
-  border:1px solid var(--line);cursor:zoom-in;background:#fff}
-.shots figcaption{font-size:11.5px;letter-spacing:.06em;color:var(--muted);margin-top:10px}
-.lightbox{position:fixed;inset:0;z-index:90;background:rgba(20,18,15,.9);display:flex;
-  align-items:center;justify-content:center;padding:24px;cursor:zoom-out}
-.lightbox img{max-width:min(94vw,460px);max-height:92vh;border-radius:12px}
-.lightbox[hidden]{display:none}
-.chat{background:var(--card);border-radius:var(--r-card);padding:16px 16px 14px}
-.bub{background:#E6E3DA;border-radius:15px 15px 15px 5px;padding:11px 14px;margin-bottom:8px;
-  font-size:14px;line-height:1.5;max-width:92%}
-.bub.out{background:#FAE7BF;margin-left:auto;border-radius:15px 15px 5px 15px}
-.who{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:12px}
-.press{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 0}
-.pitem{display:flex;flex-direction:column;gap:10px}
-.pitem b{font-family:"Prata",serif;font-weight:400;font-size:19px;display:block}
-.pitem span{font-size:13px;color:var(--muted);display:block;margin-top:3px}
-.pitem a{font-size:14px;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--amber);
-  align-self:flex-start;padding-bottom:2px}
-.album{display:grid;grid-template-columns:1fr 1fr;gap:12px 12px}
+.shots figure{margin:0;flex:none;width:220px;scroll-snap-align:start}
+.shots img{width:100%;height:340px;object-fit:cover;object-position:top;border-radius:14px;border:1px solid var(--line);cursor:zoom-in;background:#fff}
+.shots figcaption{font-size:14px;font-weight:500;color:#2A3546;margin-top:10px}
+.hint{font-size:13.5px;color:var(--muted);margin:8px 0 0}
+.lightbox{position:fixed;inset:0;z-index:90;background:rgba(10,16,26,.9);display:flex;align-items:center;justify-content:center;padding:24px;cursor:zoom-out}
+.lightbox img{max-width:min(94vw,480px);max-height:92vh;border-radius:12px}
+
+/* about */
+.about{display:grid;gap:32px;align-items:center}
+.album{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .album figure{margin:0}
-.album img{width:100%;border-radius:14px;object-fit:cover;aspect-ratio:4/5}
-.album .shift{margin-top:26px}
-.album figcaption{font-size:11.5px;color:var(--muted);margin-top:8px}
-.q{padding:20px 0;border-top:1px solid var(--line)}
-.q p{margin:0 0 8px;font-size:15px;line-height:1.55}
-.draftnote{font-size:11.5px;color:#A29A8B;margin:18px 0 0}
-.q b{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:500}
+.album img{width:100%;border-radius:16px;object-fit:cover;aspect-ratio:4/5}
+.album .shift{margin-top:28px}
+.album figcaption{font-size:13px;color:var(--muted);margin-top:7px}
+.about p{color:var(--body);font-size:17px;line-height:1.6;margin:0 0 14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 18px}
+.chips span{background:#fff;border:1px solid #DDE3EB;border-radius:999px;padding:7px 14px;font-size:14px}
+.press{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-bottom:20px}
+.press .kicker{margin:0}
+.press b{font-size:17px}
+.press a{color:var(--accent);font-weight:500}
+.rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 20px 8px;scrollbar-width:none;max-width:1180px;margin:0 auto}
+.rail::-webkit-scrollbar{display:none}
+.rail figure{margin:0;flex:none;width:200px;scroll-snap-align:start}
+.rail img{width:100%;height:240px;object-fit:cover;border-radius:14px}
+.rail figcaption{font-size:13.5px;color:var(--muted);padding-top:8px}
+.raillbl{margin-top:44px}
 
-.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);
-  border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.stat{background:var(--bg);padding:20px 16px;text-align:center}
-.stat b{display:block;font-family:"Prata",serif;font-size:28px;line-height:1.1}
-.stat span{display:block;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:7px}
-
-section{padding:52px 0}
-.kicker{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:0 0 12px}
-h2{font-family:"Prata",serif;font-weight:400;font-size:clamp(24px,5.6vw,36px);line-height:1.26;margin:0 0 10px}
-h2 em{font-style:normal;border-bottom:2px solid var(--amber);padding-bottom:1px}
-.sec-lead{color:var(--body);margin:0 0 26px;max-width:58ch;font-size:15px}
-
-.dest{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:34px}
-.dcard{background:var(--card);border-radius:var(--r-card);overflow:hidden;display:block;
-  text-decoration:none;transition:transform .15s ease}
-.dcard:active{transform:scale(.98)}
-.pricing{scroll-margin-top:74px}
-.dcard img{width:100%;height:150px;object-fit:cover}
-.dcard .bd{padding:13px 15px 16px}
-.dcard h3{margin:0 0 3px;font-size:15px;font-weight:600;display:flex;justify-content:space-between;align-items:center}
-.dcard h3 i{font-style:normal;color:var(--muted);font-size:13px}
-.dcard p{margin:0;font-size:12.5px;color:var(--muted)}
-
-/* tabs */
-.tabs{display:inline-flex;background:#E5E2DA;border-radius:var(--r-btn);padding:4px;margin-bottom:8px;gap:4px;max-width:100%}
-.tab{font-size:13.5px;font-weight:600;color:var(--body);padding:11px 17px;border-radius:var(--r-btn);
-  cursor:pointer;white-space:nowrap;user-select:none;transition:.15s}
-.tab:hover{color:var(--ink)}
-.tabin{position:absolute;opacity:0;width:0;height:0;pointer-events:none}
-.tabin:focus-visible + .tabin + .tabs,.tabin:focus-visible + .tabs{outline:3px solid #B58A2A;outline-offset:3px;border-radius:var(--r-btn)}
-#tab-mine:checked ~ .tabs label[for="tab-mine"],
-#tab-student:checked ~ .tabs label[for="tab-student"]{background:var(--bg);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.08)}
-#tab-mine:checked ~ #pane-student,#tab-student:checked ~ #pane-mine{display:none}
-#tab-mine:checked ~ .note-student,#tab-student:checked ~ .note-mine{display:none}
-.copylink{margin-top:16px;border:1px solid #D6D0C3;background:transparent;color:var(--muted);
-  font:inherit;font-size:12.5px;border-radius:var(--r-btn);padding:8px 15px;cursor:pointer}
-.copylink:hover{border-color:var(--amber);color:var(--ink)}
-.para .copylink{border-color:#4A453B;color:#9C9689}
-.para .copylink:hover{border-color:var(--amber);color:#fff}
-.tabnote{font-size:13px;color:var(--muted);margin:10px 0 20px;max-width:56ch}
-.pane[hidden]{display:none}
-
-/* service accordion */
-.svc{background:var(--card);border-radius:14px;margin-bottom:9px;overflow:hidden}
-.svc summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;
-  gap:16px;padding:17px 19px;transition:background .15s ease}
-.svc summary:hover{background:#F1EFE8}
-.sright{display:flex;align-items:center;gap:14px;flex:none}
-.chev{width:28px;height:28px;border-radius:50%;border:1.5px solid #D6D0C3;flex:none;
-  display:inline-flex;align-items:center;justify-content:center;transition:.2s}
-.chev::before{content:"";width:7px;height:7px;margin-top:-3px;
-  border-right:1.7px solid var(--ink);border-bottom:1.7px solid var(--ink);transform:rotate(45deg)}
-.svc summary:hover .chev{border-color:var(--amber)}
-.svc[open] .chev{background:var(--amber);border-color:var(--amber);transform:rotate(180deg)}
-.para .chev{border-color:#4A453B} .para .chev::before{border-color:#E7E2D6}
-.para .svc summary:hover{background:#332F29}
-.para .svc[open] .chev::before{border-color:var(--amber-ink)}
-.svc summary::-webkit-details-marker{display:none}
-.sname{font-weight:600;font-size:15.5px}
-.sprice{font-family:"Prata",serif;font-size:20px;white-space:nowrap}
-.svc[open] summary{border-bottom:1px solid var(--line)}
-.sbody{padding:16px 19px 20px}
-.sbody ul{margin:0;padding:0;list-style:none}
-.sbody li{display:flex;gap:11px;font-size:14.5px;line-height:1.5;padding:6px 0;color:var(--body)}
-.sbody li::before{content:"";flex:none;width:5px;height:5px;border-radius:50%;background:var(--amber);margin-top:9px}
-.extra{margin-top:14px;padding-top:13px;border-top:1px solid var(--line);font-size:13px;color:var(--muted);line-height:1.6}
-.legal{margin-top:18px;font-size:12.5px;color:var(--muted);line-height:1.6}
-
-/* paralegal */
-.para{background:#1F1D19;border-radius:var(--r-card);padding:26px 20px 28px;color:#E7E2D6}
-.para .kicker{color:#9C9689}
-.para h2{color:#fff} .para h2 em{border-color:var(--amber)}
-.para .sec-lead{color:#B7B1A3}
-.para .svc{background:#2A2722}
-.para .sname{color:#F2EEE4} .para .sprice{color:#fff}
-.para .sbody li{color:#C6C0B2}
-.para .svc[open] summary{border-color:#3B372F}
-.para .extra{border-color:#3B372F;color:#9C9689}
-
-.about{display:grid;gap:26px}
-.stack{position:relative;padding-bottom:56px}
-.stack .big{width:82%;border-radius:var(--r-card);aspect-ratio:4/5;object-fit:cover}
-.stack .small{position:absolute;right:0;bottom:0;width:46%;border-radius:var(--r-card);
-  aspect-ratio:3/4;object-fit:cover;border:6px solid var(--bg)}
-.about p{color:var(--body);font-size:15.5px;margin:0 0 14px}
-
-.band{background:var(--card);border:1px solid var(--line);border-radius:var(--r-card);padding:26px}
-.band h3{margin:0 0 8px;font-family:"Prata",serif;font-weight:400;font-size:21px}
-.band p{margin:0 0 20px;font-size:14.5px;color:var(--muted)}
-
-.course{position:relative;border-radius:var(--r-card);overflow:hidden;color:#fff;isolation:isolate}
+/* course banner */
+.course{position:relative;border-radius:22px;overflow:hidden;color:#fff;isolation:isolate}
 .course img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 20%;z-index:-2}
-.course::after{content:"";position:absolute;inset:0;z-index:-1;
-  background:linear-gradient(180deg,rgba(20,18,15,.15),rgba(20,18,15,.86))}
-.course .inner{padding:180px 22px 26px}
-.course h3{font-family:"Prata",serif;font-weight:400;font-size:23px;margin:0 0 8px}
-.course p{margin:0 0 18px;font-size:14.5px;color:#DDD6C7;max-width:44ch}
+.course::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(14,26,43,.94) 0%,rgba(14,26,43,.78) 55%,rgba(14,26,43,.35) 100%)}
+.course .inner{padding:40px 24px;max-width:620px}
+.course .kicker{color:#A9B8CC}
+.course h2{color:#fff}
+.course p{color:#D3DCE8;font-size:17px;margin:0 0 18px}
+.cfacts{display:flex;flex-wrap:wrap;gap:22px;margin:0 0 24px}
+.cfacts b{display:block;font-size:22px} .cfacts span{font-size:13px;color:#A9B8CC}
 
-details.faq{background:var(--card);border-radius:14px;padding:17px 19px;margin-bottom:9px}
-details.faq summary{cursor:pointer;font-weight:600;font-size:15px;list-style:none;display:flex;
-  justify-content:space-between;align-items:center;gap:14px}
-details.faq summary::-webkit-details-marker{display:none}
-details.faq summary::after{content:"+";color:var(--amber);font-size:20px}
-details.faq[open] summary::after{content:"–"}
-details.faq p{margin:12px 0 0;font-size:14.5px;color:var(--body);line-height:1.55}
+/* accordions (faq + course program) */
+.accs{border-top:1px solid var(--line)}
+.acc{border-bottom:1px solid var(--line)}
+.acc summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;
+  padding:20px 0;font-size:18px;font-weight:600;min-height:44px}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary::after{content:"";flex:none;width:22px;height:22px;transition:transform .2s;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230E1A2B' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat center/contain}
+.acc[open] summary::after{transform:rotate(180deg)}
+.acc p{margin:0 0 20px;font-size:16px;line-height:1.6;color:var(--body);max-width:68ch}
 
-.contactgrid{display:grid;gap:24px;align-items:center}
-.contactgrid img{width:100%;border-radius:var(--r-card);aspect-ratio:4/5;object-fit:cover;object-position:center 22%}
-.social{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+/* contact */
+.contact{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px 22px;display:grid;gap:28px;align-items:center}
+.contact img{width:100%;border-radius:18px;aspect-ratio:4/5;object-fit:cover;object-position:center 22%}
+.contact p{color:var(--body);font-size:17px;line-height:1.6;margin:0 0 16px}
+.tip{background:var(--bg);border-radius:12px;padding:14px 16px;font-size:15px;color:#2A3546;margin-bottom:20px}
+.contact .btns{display:flex;flex-direction:column;gap:10px;max-width:420px}
+.contact .btns .btn{justify-content:space-between;font-size:17px;padding:16px 22px}
+.small{font-size:13.5px;color:var(--muted);margin-top:12px}
+
+/* footer */
+footer{background:var(--ink);color:#C9D3E1;padding:44px 0 40px;font-size:14px;line-height:1.65}
+footer a{color:#E5EBF3;text-decoration:none} footer a:hover{text-decoration:underline}
+.fgrid{display:grid;gap:28px;margin-bottom:28px}
+.fgrid h4{margin:0 0 12px;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:#A9B8CC;font-weight:600}
+.fgrid ul{margin:0;padding:0;list-style:none}
+.fgrid li{margin-bottom:8px}
+footer .mark b{color:#fff} footer .mark span{color:#A9B8CC}
+.fsoc{display:flex;gap:8px;margin-top:16px}
+footer .iconbtn{border-color:#3A4A63;color:#fff}
+footer .iconbtn:hover{background:#fff;color:var(--ink);text-decoration:none}
+.flegal{margin:0;padding-top:22px;border-top:1px solid #24344D;font-size:13px;color:#A9B8CC;max-width:90ch}
+
+/* mobile sticky CTA */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 16px 14px;
+  background:linear-gradient(to top,rgba(244,246,249,.98) 72%,rgba(244,246,249,0))}
+
+/* course page */
 #course{display:none}
 body:has(#course:target) #course,body:has(#course :target) #course{display:block}
 body:has(#course:target) #main,body:has(#course :target) #main{display:none}
-.back{font-size:13.5px;color:var(--muted);text-decoration:none}
+.back{font-size:15px;color:var(--muted);text-decoration:none;font-weight:500}
 .back:hover{color:var(--ink)}
-a.mark{text-decoration:none}
-.pricebox{display:inline-flex;align-items:baseline;gap:12px;margin-bottom:20px}
-.pricebox b{font-family:"Prata",serif;font-weight:400;font-size:42px}
-.pricebox span{font-size:13.5px;color:var(--muted)}
-.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);
-  border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.fact{background:var(--bg);padding:20px 16px;text-align:center}
-.fact b{display:block;font-family:"Prata",serif;font-size:24px;line-height:1.15}
-.fact span{display:block;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:7px}
-.mtext{margin:0;font-size:14.5px;color:var(--body);line-height:1.55}
-.who{display:grid;gap:12px}
-.wcard{background:var(--card);border-radius:var(--r-card);padding:22px}
-.wcard h3{margin:0 0 8px;font-size:16px;font-weight:700}
-.wcard p{margin:0;font-size:14.5px;color:var(--body);line-height:1.55}
-.honest{background:#1F1D19;color:#C9C3B6;border-radius:var(--r-card);padding:26px}
-.honest h2{color:#fff} .honest .kicker{color:#9C9689}
-.honest ul{margin:0;padding:0;list-style:none}
-.honest li{display:flex;gap:11px;font-size:14.5px;line-height:1.55;padding:9px 0;border-bottom:1px solid #322E28}
+.chero{padding:48px 0 32px;text-align:center}
+.chero .lead{margin-left:auto;margin-right:auto}
+.pricebox{display:inline-flex;align-items:baseline;gap:12px;margin-bottom:22px}
+.pricebox b{font-size:44px;font-weight:700}
+.pricebox span{font-size:15px;color:var(--muted)}
+.cimg{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:22px}
+.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:24px}
+.fact{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center}
+.fact b{display:block;font-size:22px} .fact span{display:block;font-size:13.5px;color:var(--muted);margin-top:4px}
+.whofor{display:grid;gap:14px}
+.wcard{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.wcard h3{font-size:18px;margin-bottom:8px}
+.wcard p{margin:0;color:var(--body);font-size:15.5px}
+.honest{background:var(--ink);color:#C9D3E1;border-radius:22px;padding:28px 24px}
+.honest .kicker{color:#A9B8CC} .honest h2{color:#fff}
+.honest ul{margin:12px 0 0;padding:0;list-style:none}
+.honest li{position:relative;padding:12px 0 12px 22px;border-bottom:1px solid #24344D;font-size:15.5px}
 .honest li:last-child{border-bottom:0}
-.honest li::before{content:"";flex:none;width:5px;height:5px;border-radius:50%;background:var(--amber);margin-top:9px}
-.cta-band{background:var(--card);border:1px solid var(--line);border-radius:var(--r-card);padding:26px;text-align:center}
-.cta-band .sec-lead{margin-left:auto;margin-right:auto}
-.cta-band .social{justify-content:center}
-.igband{background:var(--card);border:1px solid var(--line);border-radius:var(--r-card);padding:24px;
-  display:flex;flex-direction:column;gap:18px;align-items:flex-start}
-.igband h3{margin:0 0 8px;font-family:"Prata",serif;font-weight:400;font-size:21px}
-.igtext{margin:0;font-size:14.5px;color:var(--body);max-width:52ch}
-footer{border-top:1px solid var(--line);padding:36px 0 40px;font-size:13px;color:var(--muted);line-height:1.65}
-.fgrid{display:grid;gap:28px;margin-bottom:28px}
-.fgrid h4{margin:0 0 12px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:600}
-.fgrid ul{margin:0;padding:0;list-style:none}
-.fgrid li{margin-bottom:9px}
-.fgrid a{color:var(--ink);text-decoration:none;font-size:14px}
-.fgrid a:hover{border-bottom:1px solid var(--amber)}
-.fsub{margin:10px 0 16px;font-size:13.5px;color:var(--muted)}
-.flegal{margin:0;padding-top:22px;border-top:1px solid var(--line);font-size:12px;line-height:1.6;max-width:88ch}
-.fsoc{display:flex;gap:8px;margin-bottom:16px}
-.sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 16px 14px;
-  background:linear-gradient(to top,rgba(239,237,232,.98) 72%,rgba(239,237,232,0))}
+.honest li::before{content:"";position:absolute;left:0;top:21px;width:7px;height:7px;border-radius:50%;background:#7EA2F2}
+.cta-band{background:#fff;border:1px solid var(--line);border-radius:22px;padding:32px 24px;text-align:center}
+.cta-band .sec-lead{margin:0 auto 22px}
+.cta-band .ctas{justify-content:center}
 
-@media (min-width:900px){
-  body{padding-bottom:0}
-  .nav ul{display:flex} .nav .btn{display:inline-flex}
-  .sticky{display:none}
-  .hero{padding:66px 0 38px}
-  .heroshot{max-width:1080px;margin:0 auto;padding:0 20px}
-  .heroshot .main{aspect-ratio:16/9;border-radius:var(--r-card);object-position:center 46%}
-  .heroshot .inset{display:block;position:absolute;right:44px;bottom:-46px;width:190px;
-    border-radius:14px;aspect-ratio:3/4;object-fit:cover;border:7px solid var(--bg);box-shadow:0 16px 36px rgba(22,23,26,.18)}
-  .strip{padding-top:78px}
-  .rail figure{width:236px} .rail img{height:280px}
-  .qcols{display:grid;gap:14px}
-.qcols{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:start}
+@media (min-width:700px){
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .grid{grid-template-columns:repeat(2,1fr)}
   .stats{grid-template-columns:repeat(4,1fr)}
-  .stat{padding:26px} .stat b{font-size:38px}
-  .dest{grid-template-columns:repeat(4,1fr);gap:16px}
-  .dcard img{height:210px}
-  .para{padding:44px 40px}
-  .about{grid-template-columns:1fr 1fr;gap:52px;align-items:center}
-  .pitem{flex-direction:row;align-items:center;justify-content:space-between;gap:30px}
-  .album{gap:14px} .album .shift{margin-top:40px}
-  .band{display:flex;align-items:center;justify-content:space-between;gap:32px;padding:32px 36px}
-  .band p{margin:0} .band .txt{max-width:54ch}
-  .course .inner{padding:250px 40px 38px} .course h3{font-size:28px}
-  .contactgrid{grid-template-columns:.85fr 1.15fr;gap:48px}
-  .igband{flex-direction:row;align-items:center;justify-content:space-between;gap:36px;padding:30px 34px}
+  .facts{grid-template-columns:repeat(4,1fr)}
+  .whofor{grid-template-columns:repeat(3,1fr)}
+}
+@media (min-width:960px){
+  body{padding-bottom:0}
+  .sticky{display:none}
+  .nav ul{display:flex} .nav .btn{display:inline-flex}
+  .hero{padding:72px 0 64px}
+  .hero .wrap{grid-template-columns:1.15fr .85fr;gap:56px}
+  .badge{left:-24px;bottom:30px}
+  .steps{grid-template-columns:repeat(4,1fr)}
+  .grid{grid-template-columns:repeat(3,1fr)}
+  section{padding:84px 0}
+  .about{grid-template-columns:1fr 1fr;gap:56px}
+  .rail figure{width:230px} .rail img{height:280px}
+  .course .inner{padding:64px 56px}
+  .contact{grid-template-columns:.8fr 1.2fr;gap:48px;padding:40px}
   .fgrid{grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
-  .facts{grid-template-columns:repeat(4,1fr)} .fact{padding:26px} .fact b{font-size:30px}
-  .who{grid-template-columns:repeat(3,1fr);gap:16px}
-  .honest{padding:40px 38px}
-  section{padding:80px 0}
+  .honest{padding:44px 40px}
+  .chero{padding:72px 0 40px}
 }
 @media (prefers-reduced-motion:reduce){
   html.js .rv{opacity:1!important;transform:none!important}
@@ -288,247 +267,314 @@ footer{border-top:1px solid var(--line);padding:36px 0 40px;font-size:13px;color
 }
 </style>
 <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
 
 <div class="page" id="main">
-<nav class="nav">
+<nav class="nav" aria-label="Основное меню">
   <div class="wrap">
-    <div class="mark">Эльгина</div>
+    <a class="mark" href="#top"><b>Elgina Visa</b><span>Визовый специалист · Чикаго</span></a>
     <ul>
-      <li><a href="#services">Услуги</a></li>
-      <li><a href="#para">Паралегал</a></li>
+      <li><a href="#services">Услуги и цены</a></li>
+      <li><a href="#how">Как работаю</a></li>
+      <li><a href="#reviews">Отзывы</a></li>
       <li><a href="#about">Обо мне</a></li>
       <li><a href="#faq">Вопросы</a></li>
+      <li><a href="#course">Курс</a></li>
     </ul>
-    <div class="navsoc">
+    <div class="navright">
       <a class="iconbtn" href="#contact" data-c="link_telegram" aria-label="Telegram"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.9 19c-.2 1-.8 1.3-1.7.8l-4.6-3.4-2.2 2.1c-.3.3-.5.5-1 .5l.4-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.3 12.5 1.7 11c-1-.3-1-1 .2-1.5l18.7-7.2c.8-.3 1.5.2 1.3 2z"/></svg></a>
       <a class="iconbtn" href="https://www.instagram.com/elgina_usa/" data-c="link_instagram" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.4"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.4" cy="6.6" r="1.15" fill="currentColor" stroke="none"/></svg></a>
-      <a class="btn" href="#contact">Написать</a>
+      <a class="btn" href="#contact">Консультация · $50</a>
     </div>
   </div>
 </nav>
 
-<header class="hero">
-  <div class="wrap narrow">
-    <p class="eyebrow rv">Визовый специалист · Чикаго</p>
-    <h1 class="rv"><span data-c="hero_title1">Виза без ошибок,</span> <em data-c="hero_title2">которые стоят денег</em></h1>
-    <p class="lead rv" data-c="hero_lead">Разбираю ваш случай, готовлю документы и к собеседованию. Вы заранее знаете каждый шаг и каждую сумму, включая ту, что платится консульству, а не мне</p>
-    <a class="btn rv" href="#contact">Записаться на консультацию</a>
+<!-- HERO -->
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <span class="pill rv">США · Шенген · Азия · Грин-карта · Гражданство</span>
+      <h1 class="rv"><span data-c="hero_title1">Помогаю получить визу —</span> <span data-c="hero_title2">понятно, честно и без скрытых платежей</span></h1>
+      <p class="lead rv" data-c="hero_lead">Разбираю ваш случай, готовлю документы и к собеседованию. Вы заранее знаете каждый шаг и каждую сумму, включая ту, что платится консульству, а не мне</p>
+      <div class="ctas rv">
+        <a class="btn" href="#contact">Записаться на консультацию — $50</a>
+        <a class="btn ghost" href="#services">Смотреть цены</a>
+      </div>
+      <div class="stats rv">
+        <div class="stat"><b data-c="stat_clients">600+</b><span>клиентов</span></div>
+        <div class="stat"><b data-c="stat_cases">450+</b><span>успешных кейсов</span></div>
+        <div class="stat"><b data-c="stat_days">14 дней</b><span>средний срок кейса</span></div>
+        <div class="stat"><b data-c="stat_years">4 года</b><span>живу в США</span></div>
+      </div>
+    </div>
+    <div class="heroshot rv">
+      <img class="main" fetchpriority="high" src="/.netlify/images?url=/img/glavnoe-foto.jpg&w=1000&fit=cover" alt="Эльгина, визовый специалист" onerror="this.onerror=null;this.src='/img/glavnoe-foto.jpg'">
+      <div class="badge">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#15803D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+        <div><b>Все сборы — заранее</b><span>без скрытых платежей</span></div>
+      </div>
+    </div>
   </div>
 </header>
 
-<div class="heroshot rv">
-  <img class="main" fetchpriority="high" src="/.netlify/images?url=/img/glavnoe-foto.jpg&w=1400&fit=cover" alt="Эльгина" onerror="this.onerror=null;this.src='/img/glavnoe-foto.jpg'">
-  <img class="inset" src="/.netlify/images?url=/img/portret.jpg&w=900&fit=cover" alt="Эльгина" onerror="this.onerror=null;this.src='/img/portret.jpg'">
-</div>
-
-<div class="strip">
-  <p class="lbl rv">Визы, которыми пользуюсь сама</p>
-  <div class="rail">
-    <figure class="rv"><img src="/.netlify/images?url=/img/evropa.jpg&w=1400&fit=cover" alt="Париж" onerror="this.onerror=null;this.src='/img/evropa.jpg'"><figcaption>Париж · шенген</figcaption></figure>
-    <figure class="rv"><img src="/.netlify/images?url=/img/poezdka-islandiya.jpg&w=900&fit=cover" alt="Исландия" onerror="this.onerror=null;this.src='/img/poezdka-islandiya.jpg'"><figcaption>Исландия · шенген</figcaption></figure>
-    <figure class="rv"><img src="/.netlify/images?url=/img/aziya.jpg&w=900&fit=cover" alt="Сеул" onerror="this.onerror=null;this.src='/img/aziya.jpg'"><figcaption>Сеул · виза в Корею</figcaption></figure>
-    <figure class="rv"><img src="/.netlify/images?url=/img/poezdka-dubai.jpg&w=900&fit=cover" alt="Дубай" onerror="this.onerror=null;this.src='/img/poezdka-dubai.jpg'"><figcaption>Дубай · виза ОАЭ</figcaption></figure>
-    <figure class="rv"><img src="/.netlify/images?url=/img/ssha.jpg&w=900&fit=cover" alt="Лос-Анджелес" onerror="this.onerror=null;this.src='/img/ssha.jpg'"><figcaption>Лос-Анджелес · виза США</figcaption></figure>
-    <figure class="rv"><img src="/.netlify/images?url=/img/poezdka-chikago.jpg&w=1000&fit=cover" alt="Чикаго" onerror="this.onerror=null;this.src='/img/poezdka-chikago.jpg'"><figcaption>Чикаго · дом</figcaption></figure>
-  </div>
-</div>
-
-<section id="reviews" style="padding-top:40px">
+<!-- HOW -->
+<section id="how" class="white">
   <div class="wrap">
-    <p class="kicker rv">Отзывы</p>
-    <h2 class="rv">Что пишут <em>после одобрения</em></h2>
-    <p class="sec-lead rv">Реальные переписки с клиентами. Имена и документы закрыты</p>
-  </div>
-  <div class="shots">
-    <figure class="rv"><img loading="lazy" src="/.netlify/images?url=/img/otzyv-1.jpg&w=700&fit=cover" alt="Отзыв клиента" onerror="this.onerror=null;this.src='/img/otzyv-1.jpg'"><figcaption>Туристическая виза · Бишкек</figcaption></figure>
-    <figure class="rv"><img loading="lazy" src="/.netlify/images?url=/img/otzyv-2.jpg&w=700&fit=cover" alt="Отзыв клиента" onerror="this.onerror=null;this.src='/img/otzyv-2.jpg'"><figcaption>Виза одобрена · Бишкек</figcaption></figure>
-    <figure class="rv"><img loading="lazy" src="/.netlify/images?url=/img/otzyv-3.jpg&w=700&fit=cover" alt="Отзыв клиента" onerror="this.onerror=null;this.src='/img/otzyv-3.jpg'"><figcaption>Грин-карта · с 2021 года</figcaption></figure>
-    <figure class="rv"><img loading="lazy" src="/.netlify/images?url=/img/otzyv-4.jpg&w=700&fit=cover" alt="Отзыв клиента" onerror="this.onerror=null;this.src='/img/otzyv-4.jpg'"><figcaption>Визы всей семье · Ош</figcaption></figure>
-    <figure class="rv"><img loading="lazy" src="/.netlify/images?url=/img/otzyv-5.jpg&w=700&fit=cover" alt="Отзыв клиента" onerror="this.onerror=null;this.src='/img/otzyv-5.jpg'"><figcaption>Иммиграционная виза · Бишкек</figcaption></figure>
-    <figure class="rv"><img loading="lazy" src="/.netlify/images?url=/img/otzyv-6.jpg&w=700&fit=cover" alt="Отзыв клиента" onerror="this.onerror=null;this.src='/img/otzyv-6.jpg'"><figcaption>Грин-карта · выигрыш 2021</figcaption></figure>
+    <p class="kicker rv">Как работаю</p>
+    <h2 class="rv">Четыре шага до собеседования</h2>
+    <p class="sec-lead rv">От первого сообщения до решения консула вы всегда знаете, что происходит.</p>
+    <div class="steps">
+      <div class="step rv"><span class="num">1</span><h3>Консультация · $50</h3><p>Разбираем ситуацию, подбираем тип визы и честно оцениваем шансы.</p></div>
+      <div class="step rv"><span class="num">2</span><h3>Кейс и документы</h3><p>Готовлю анкету и пакет документов под ваш случай — ничего лишнего.</p></div>
+      <div class="step rv"><span class="num">3</span><h3>Запись и подготовка</h3><p>Записываю на собеседование и готовлю к вопросам консула.</p></div>
+      <div class="step rv"><span class="num">4</span><h3>Решение консула</h3><p>Остаюсь на связи до результата. При отказе разбираем причину.</p></div>
+    </div>
   </div>
 </section>
 
-<div class="wrap">
-  <div class="stats rv">
-    <div class="stat"><b data-c="stat_clients">600+</b><span>клиентов</span></div>
-    <div class="stat"><b data-c="stat_cases">450+</b><span>успешных кейсов</span></div>
-    <div class="stat"><b data-c="stat_years">4 года</b><span>живу в США</span></div>
-    <div class="stat"><b data-c="stat_days">14 дней</b><span>средний срок кейса</span></div>
-  </div>
-</div>
-
+<!-- SERVICES -->
 <section id="services">
   <div class="wrap">
-    <p class="kicker rv">Услуги</p>
-    <h2 class="rv">Куда вам <em>нужна виза</em></h2>
-    <p class="sec-lead rv">Нажмите на услугу, чтобы увидеть, что входит в работу и какие сборы платятся сверх неё</p>
-
-    <div class="dest">
-      <a class="dcard rv" href="#pricelist"><img src="/.netlify/images?url=/img/ssha.jpg&w=900&fit=cover" alt="США" onerror="this.onerror=null;this.src='/img/ssha.jpg'">
-        <div class="bd"><h3>США</h3><p>Туристическая, студенческая</p></div></a>
-      <a class="dcard rv" href="#pricelist"><img src="/.netlify/images?url=/img/evropa.jpg&w=1400&fit=cover" alt="Европа" onerror="this.onerror=null;this.src='/img/evropa.jpg'">
-        <div class="bd"><h3>Европа</h3><p>Шенген в любую страну</p></div></a>
-      <a class="dcard rv" href="#pricelist"><img src="/.netlify/images?url=/img/aziya.jpg&w=900&fit=cover" alt="Азия" onerror="this.onerror=null;this.src='/img/aziya.jpg'">
-        <div class="bd"><h3>Азия</h3><p>Корея, Япония, Китай, чекап</p></div></a>
-      <a class="dcard rv" href="#pricelist"><img src="/.netlify/images?url=/img/grin-karta.jpg&w=900&fit=cover" alt="Грин-карта" onerror="this.onerror=null;this.src='/img/grin-karta.jpg'">
-        <div class="bd"><h3>Грин-карта</h3><p>Сопровождение победителей</p></div></a>
-    </div>
-
-    <div class="pricing rv" id="pricelist">
-      <input type="radio" name="pricetab" id="tab-mine" class="tabin" checked>
-      <input type="radio" name="pricetab" id="tab-student" class="tabin">
-      <div class="tabs">
-        <label class="tab" for="tab-mine">Работаю я</label>
-        <label class="tab" for="tab-student">Работает моя ученица</label>
+    <div class="svc-head">
+      <div>
+        <p class="kicker">Услуги и цены</p>
+        <h2>Куда вам нужна виза</h2>
+        <p class="sec-lead">В каждой карточке — что входит в работу и какие сборы платятся отдельно.</p>
       </div>
-      <p class="tabnote note-mine">Веду кейс лично, от первой консультации до собеседования</p>
-      <p class="tabnote note-student">Кейс ведёт выпускница моего курса, я проверяю его перед подачей. Цена ниже, объём работы тот же</p>
-      <div class="pane" id="pane-mine"><details class="svc rv" id="consult" data-cat="all">
-      <summary><span class="sname">Личная консультация</span><span class="sright"><span class="sprice" data-c="price_consult">$50</span><span class="chev"></span></span></summary>
-      <div class="sbody"><ul><li>Разбор вашей ситуации и подбор типа визы</li><li>Какие документы нужны именно вам</li><li>Как проходит процесс и запись на собеседование</li><li>Ответы на любые вопросы по вашему случаю</li></ul></div></details><details class="svc rv" id="usa-tourist" data-cat="us">
-      <summary><span class="sname">Туристическая виза в США</span><span class="sright"><span class="sprice" data-c="price_usa_tourist">$350</span><span class="chev"></span></span></summary>
-      <div class="sbody"><ul><li>Оценка шансов и составление кейса</li><li>Анкета DS-160, личный кабинет, запись на собеседование</li><li>Подготовка к интервью в консульстве</li></ul><div class="extra">Сверх стоимости: консульский сбор $185. Для граждан отдельных стран при одобрении действует депозит</div></div></details><details class="svc rv" id="usa-student" data-cat="us">
-      <summary><span class="sname">Студенческая виза в США</span><span class="sright"><span class="sprice" data-c="price_usa_student">$1200</span><span class="chev"></span></span></summary>
-      <div class="sbody"><ul><li>Подбор школы или университета, Application form</li><li>Приглашение от учебного заведения (форма I-20)</li><li>Оплата налога SEVIS, анкета DS-160</li><li>Подготовка к собеседованию</li></ul><div class="extra">Сверх стоимости: Application fee $100–250, Service fee $350, консульский сбор $185</div></div></details><details class="svc rv" id="schengen" data-cat="eu">
-      <summary><span class="sname">Шенгенская виза</span><span class="sright"><span class="sprice" data-c="price_schengen">$250</span><span class="chev"></span></span></summary>
-      <div class="sbody"><ul><li>Заполнение анкеты, подбор и бронирование отелей и билетов</li><li>Медицинская страховка по требованиям визы</li><li>Запись на интервью в консульство и подготовка к нему</li></ul><div class="extra">Сверх стоимости: консульский сбор €90–105 с человека, страховка по выбранному плану, сервисный сбор $25–50 в зависимости от страны</div></div></details><details class="svc rv" id="greencard" data-cat="gc">
-      <summary><span class="sname">Сопровождение победителей грин-карты</span><span class="sright"><span class="sprice" data-c="price_greencard">$350</span><span class="chev"></span></span></summary>
-      <div class="sbody"><ul><li>Консультация по всем этапам после выигрыша</li><li>Подготовка документов и анкета DS-260</li><li>Надёжный адрес в США для доставки документов</li><li>Подготовка к собеседованию и поддержка до конца</li></ul><div class="extra">Сверх стоимости: консульский сбор $330, медицинское обследование $200, сборы за выпуск грин-карты $220</div></div></details><details class="svc rv" id="japan" data-cat="asia">
-      <summary><span class="sname">Виза в Японию</span><span class="sright"><span class="sprice" data-c="price_japan">$200</span><span class="chev"></span></span></summary>
-      <div class="sbody"><ul><li>Заполнение анкеты</li><li>Подбор и бронирование отелей и авиабилетов</li><li>Запись на интервью в консульство</li><li>Подготовка к собеседованию</li></ul><div class="extra">Сверх стоимости: консульский сбор, сумма зависит от консульства</div></div></details><details class="svc rv" id="korea" data-cat="asia">
-      <summary><span class="sname">Виза в Южную Корею</span><span class="sright"><span class="sprice" data-c="price_korea">$200</span><span class="chev"></span></span></summary>
-      <div class="sbody"><ul><li>Консультация по всем вопросам туристической визы</li><li>Оценка шансов</li><li>Составление кейса и заполнение анкеты</li><li>Личный кабинет и запись на собеседование</li><li>Подготовка к интервью</li></ul><div class="extra">Сверх стоимости: консульский сбор, сумма зависит от консульства</div></div></details><details class="svc rv" id="china" data-cat="asia">
-      <summary><span class="sname">Виза в Китай</span><span class="sright"><span class="sprice" data-c="price_china">$200</span><span class="chev"></span></span></summary>
-      <div class="sbody"><ul><li>Консультация и подготовка полного пакета документов</li><li>Заполнение анкеты</li><li>Бронирование отеля и авиабилетов при необходимости</li><li>Запись в визовый центр и сопровождение при подаче</li><li>Отслеживание статуса визы</li></ul><div class="extra">Сверх стоимости: консульский сбор, сумма зависит от консульства</div></div></details><details class="svc rv" id="korea-medical" data-cat="asia">
-      <summary><span class="sname">Медицинский чекап в Южной Корее</span><span class="sright"><span class="sprice" data-c="price_korea_medical">$350</span><span class="chev"></span></span></summary>
-      <div class="sbody"><ul><li>Подбор клиники и программы чекапа, от базовой до премиум</li><li>Консультация с переводчиком</li><li>Бронь отелей и авиабилетов, согласование даты</li><li>Помощь в оформлении визы</li><li>Перевод медицинских заключений на русский язык</li><li>Сопровождение по прилёту: встреча, трансфер, переводчик</li></ul><div class="extra">Сверх стоимости: сам чекап в клинике, от $300 до $3000 в зависимости от программы. Трансфер и переводчик оплачиваются отдельно</div></div></details></div>
-      <div class="pane" id="pane-student"><details class="svc rv" id="tourist-uchenica" data-cat="us">
-      <summary><span class="sname">Туристическая виза</span><span class="sright"><span class="sprice" data-c="price_tourist_uchenica">$250</span><span class="chev"></span></span></summary>
-      <div class="sbody"><ul><li>Тот же объём работы, что и со мной</li><li>Ведёт выпускница моего курса под моим контролем</li><li>Я проверяю кейс перед подачей</li></ul></div></details><details class="svc rv" id="student-uchenica" data-cat="us">
-      <summary><span class="sname">Студенческая виза</span><span class="sright"><span class="sprice" data-c="price_student_uchenica">$500</span><span class="chev"></span></span></summary>
-      <div class="sbody"><ul><li>Подбор учебного заведения и полный пакет документов</li><li>Ведёт выпускница моего курса под моим контролем</li></ul></div></details><details class="svc rv" id="schengen-2" data-cat="eu">
-      <summary><span class="sname">Шенгенская виза</span><span class="sright"><span class="sprice" data-c="price_schengen_2">$150</span><span class="chev"></span></span></summary>
-      <div class="sbody"><ul><li>Анкета, брони, страховка, запись на интервью</li><li>Ведёт выпускница моего курса под моим контролем</li></ul></div></details></div>
+      <div class="seg" role="group" aria-label="Кто ведёт кейс">
+        <button type="button" data-who="me" aria-pressed="true">Веду я</button>
+        <button type="button" data-who="student" aria-pressed="false">Ученица · дешевле</button>
+      </div>
     </div>
 
+    <p class="note" id="note-student" hidden>Кейс ведёт выпускница моего курса, я проверяю его перед подачей. Объём работы тот же, цена ниже.</p>
+
+    <div class="tabs" role="group" aria-label="Направление">
+      <button type="button" class="tab" data-cat="all" aria-pressed="true">Все</button>
+      <button type="button" class="tab" data-cat="us" aria-pressed="false">США</button>
+      <button type="button" class="tab" data-cat="eu" aria-pressed="false">Европа</button>
+      <button type="button" class="tab" data-cat="asia" aria-pressed="false">Азия и медтуризм</button>
+      <button type="button" class="tab" data-cat="gc" aria-pressed="false">Грин-карта</button>
+      <button type="button" class="tab" data-cat="para" aria-pressed="false">Паралегал и нотариус</button>
+    </div>
+
+    <div class="consult" id="consult">
+      <div>
+        <h3>Личная консультация</h3>
+        <p>Разбор ситуации, подбор визы, список документов именно для вас и ответы на все вопросы</p>
+      </div>
+      <div class="right">
+        <span class="price" data-c="price_consult">$50</span>
+        <a class="btn light" href="#contact">Записаться</a>
+      </div>
+    </div>
+
+    <div class="grid" id="grid">
+      <!-- США -->
+      <article class="card" data-cat="us" data-who="me" id="usa-tourist">
+        <div class="card-top"><div><span class="ctag">США</span><h3>Туристическая виза в США</h3></div><b class="cprice" data-c="price_usa_tourist">$350</b></div>
+        <ul class="checks"><li>Оценка шансов и составление кейса</li><li>Анкета DS-160, личный кабинет, запись на собеседование</li><li>Подготовка к интервью в консульстве</li></ul>
+        <div class="fees"><b>Оплачивается отдельно</b>Консульский сбор $185. Для граждан отдельных стран при одобрении действует депозит</div>
+        <a class="btn dark" href="#contact">Записаться</a>
+      </article>
+      <article class="card" data-cat="us" data-who="me" id="usa-student">
+        <div class="card-top"><div><span class="ctag">США</span><h3>Студенческая виза в США</h3></div><b class="cprice" data-c="price_usa_student">$1200</b></div>
+        <ul class="checks"><li>Подбор школы или университета, Application form</li><li>Приглашение от учебного заведения (форма I-20)</li><li>Оплата налога SEVIS, анкета DS-160</li><li>Подготовка к собеседованию</li></ul>
+        <div class="fees"><b>Оплачивается отдельно</b>Application fee $100–250 · Service fee $350 · консульский сбор $185</div>
+        <a class="btn dark" href="#contact">Записаться</a>
+      </article>
+      <!-- Европа -->
+      <article class="card" data-cat="eu" data-who="me" id="schengen">
+        <div class="card-top"><div><span class="ctag">Европа</span><h3>Шенгенская виза</h3></div><b class="cprice" data-c="price_schengen">$250</b></div>
+        <ul class="checks"><li>Заполнение анкеты, подбор и бронирование отелей и билетов</li><li>Медицинская страховка по требованиям визы</li><li>Запись на интервью в консульство и подготовка к нему</li></ul>
+        <div class="fees"><b>Оплачивается отдельно</b>Консульский сбор €90–105 с человека · страховка по выбранному плану · сервисный сбор $25–50 в зависимости от страны</div>
+        <a class="btn dark" href="#contact">Записаться</a>
+      </article>
+      <!-- Грин-карта -->
+      <article class="card" data-cat="gc" data-who="me" id="greencard">
+        <div class="card-top"><div><span class="ctag">Грин-карта</span><h3>Сопровождение победителей грин-карты</h3></div><b class="cprice" data-c="price_greencard">$350</b></div>
+        <ul class="checks"><li>Консультация по всем этапам после выигрыша</li><li>Подготовка документов и анкета DS-260</li><li>Надёжный адрес в США для доставки документов</li><li>Подготовка к собеседованию и поддержка до конца</li></ul>
+        <div class="fees"><b>Оплачивается отдельно</b>Консульский сбор $330 · медицинское обследование $200 · выпуск грин-карты $220</div>
+        <a class="btn dark" href="#contact">Записаться</a>
+      </article>
+      <!-- Азия -->
+      <article class="card" data-cat="asia" data-who="me" id="korea">
+        <div class="card-top"><div><span class="ctag">Азия</span><h3>Виза в Южную Корею</h3></div><b class="cprice" data-c="price_korea">$200</b></div>
+        <ul class="checks"><li>Консультация по всем вопросам туристической визы</li><li>Оценка шансов</li><li>Составление кейса и заполнение анкеты</li><li>Личный кабинет и запись на собеседование</li><li>Подготовка к интервью</li></ul>
+        <div class="fees"><b>Оплачивается отдельно</b>Консульский сбор, сумма зависит от консульства</div>
+        <a class="btn dark" href="#contact">Записаться</a>
+      </article>
+      <article class="card" data-cat="asia" data-who="me" id="japan">
+        <div class="card-top"><div><span class="ctag">Азия</span><h3>Виза в Японию</h3></div><b class="cprice" data-c="price_japan">$200</b></div>
+        <ul class="checks"><li>Заполнение анкеты</li><li>Подбор и бронирование отелей и авиабилетов</li><li>Запись на интервью в консульство</li><li>Подготовка к собеседованию</li></ul>
+        <div class="fees"><b>Оплачивается отдельно</b>Консульский сбор, сумма зависит от консульства</div>
+        <a class="btn dark" href="#contact">Записаться</a>
+      </article>
+      <article class="card" data-cat="asia" data-who="me" id="china">
+        <div class="card-top"><div><span class="ctag">Азия</span><h3>Виза в Китай</h3></div><b class="cprice" data-c="price_china">$200</b></div>
+        <ul class="checks"><li>Консультация и полный пакет документов</li><li>Заполнение анкеты</li><li>Бронирование отеля и авиабилетов при необходимости</li><li>Запись в визовый центр и сопровождение при подаче</li><li>Отслеживание статуса визы</li></ul>
+        <div class="fees"><b>Оплачивается отдельно</b>Консульский сбор, сумма зависит от консульства</div>
+        <a class="btn dark" href="#contact">Записаться</a>
+      </article>
+      <article class="card" data-cat="asia" data-who="me" id="korea-medical">
+        <div class="card-top"><div><span class="ctag">Медтуризм</span><h3>Медицинский чекап в Южной Корее</h3></div><b class="cprice" data-c="price_korea_medical">$350</b></div>
+        <ul class="checks"><li>Подбор клиники и программы чекапа, от базовой до премиум</li><li>Консультация с переводчиком</li><li>Бронь отелей и авиабилетов, согласование даты</li><li>Помощь в оформлении визы</li><li>Перевод медицинских заключений на русский язык</li><li>Встреча, трансфер, переводчик по прилёту</li></ul>
+        <div class="fees"><b>Оплачивается отдельно</b>Сам чекап в клинике — от $300 до $3000 в зависимости от программы. Трансфер и переводчик</div>
+        <a class="btn dark" href="#contact">Записаться</a>
+      </article>
+      <!-- Паралегал -->
+      <article class="card" data-cat="para" data-who="me" id="naturalization">
+        <div class="card-top"><div><span class="ctag">Паралегал</span><h3>Натурализация — гражданство США</h3></div><b class="cprice" data-c="price_naturalization">$1000</b></div>
+        <ul class="checks"><li>Анализ ситуации и проверка на соответствие требованиям</li><li>Подготовка формы N-400 и полного пакета документов</li><li>Проверка истории поездок и проживания</li><li>Подготовка к интервью: вопросы, тест, рекомендации</li><li>Сопровождение до получения ответа</li></ul>
+        <a class="btn dark" href="#contact">Записаться</a>
+      </article>
+      <article class="card" data-cat="para" data-who="me" id="family">
+        <div class="card-top"><div><span class="ctag">Паралегал</span><h3>Воссоединение семьи</h3></div><b class="cprice" data-c="price_family">$2300</b></div>
+        <ul class="checks"><li>Определение категории: супруги, родители или дети</li><li>Форма I-130 и дополнительные формы</li><li>Сбор и проверка доказательств родства</li><li>Пакет документов для USCIS и поддержка на всех этапах</li><li>Сопровождение до получения визы или грин-карты</li></ul>
+        <a class="btn dark" href="#contact">Записаться</a>
+      </article>
+      <article class="card" data-cat="para" data-who="me" id="notary">
+        <div class="card-top"><div><span class="ctag">Нотариус</span><h3>Нотариальные услуги</h3></div><b class="cprice" data-c="price_notary">$350</b></div>
+        <ul class="checks"><li>Заверение документов и подтверждение подписи</li><li>Подготовка аффидевитов</li><li>Заверение иммиграционных форм и переводов</li></ul>
+        <div class="info">Работает лицензированный нотариус США — документы можно официально подавать в государственные органы</div>
+        <a class="btn dark" href="#contact">Записаться</a>
+      </article>
+      <!-- Ученица -->
+      <article class="card" data-cat="us" data-who="student" id="tourist-uchenica">
+        <div class="card-top"><div><span class="ctag">США</span><h3>Туристическая виза</h3></div><b class="cprice" data-c="price_tourist_uchenica">$250</b></div>
+        <ul class="checks"><li>Тот же объём работы, что и со мной</li><li>Ведёт выпускница моего курса под моим контролем</li><li>Я проверяю кейс перед подачей</li></ul>
+        <div class="fees"><b>Оплачивается отдельно</b>Консульский сбор $185</div>
+        <a class="btn dark" href="#contact">Записаться</a>
+      </article>
+      <article class="card" data-cat="us" data-who="student" id="student-uchenica">
+        <div class="card-top"><div><span class="ctag">США</span><h3>Студенческая виза</h3></div><b class="cprice" data-c="price_student_uchenica">$500</b></div>
+        <ul class="checks"><li>Подбор учебного заведения и полный пакет документов</li><li>Ведёт выпускница моего курса под моим контролем</li></ul>
+        <div class="fees"><b>Оплачивается отдельно</b>Application fee $100–250 · Service fee $350 · консульский сбор $185</div>
+        <a class="btn dark" href="#contact">Записаться</a>
+      </article>
+      <article class="card" data-cat="eu" data-who="student" id="schengen-2">
+        <div class="card-top"><div><span class="ctag">Европа</span><h3>Шенгенская виза</h3></div><b class="cprice" data-c="price_schengen_2">$150</b></div>
+        <ul class="checks"><li>Анкета, брони, страховка, запись на интервью</li><li>Ведёт выпускница моего курса под моим контролем</li></ul>
+        <div class="fees"><b>Оплачивается отдельно</b>Консульский сбор €90–105 · страховка · сервисный сбор $25–50</div>
+        <a class="btn dark" href="#contact">Записаться</a>
+      </article>
+    </div>
+
+    <div class="empty" id="empty" hidden>Эти услуги веду только я. <button type="button" class="linkbtn" id="show-mine">Показать мои цены</button></div>
+
+    <div class="band">
+      <div><h3>Рассрочка Мбанк на любую услугу</h3><p>Можно оплатить частями, для всех визовых услуг, без ограничений</p></div>
+      <a class="btn ghost" href="#contact" data-c="link_mbank">Оформить рассрочку</a>
+    </div>
     <p class="legal">Решение о выдаче визы принимает консул. Я готовлю кейс так, чтобы шансы были максимальными, но гарантировать одобрение не может никто</p>
   </div>
 </section>
 
-<section id="para" style="padding-top:10px">
+<!-- REVIEWS -->
+<section id="reviews" class="white">
   <div class="wrap">
-    <div class="para rv">
-      <p class="kicker">Новое в команде</p>
-      <h2>Услуги <em>паралегала</em></h2>
-      <p class="sec-lead">В команде работает паралегал с опытом в иммиграционных делах и лицензированный нотариус США. Сопровождаем на всех этапах, от консультации до подачи документов</p>
-      <details class="svc rv" id="naturalization" data-cat="all">
-      <summary><span class="sname">Натурализация — гражданство США</span><span class="sright"><span class="sprice" data-c="price_naturalization">$1000</span><span class="chev"></span></span></summary>
-      <div class="sbody"><ul><li>Анализ ситуации и проверка на соответствие требованиям</li><li>Подготовка формы N-400 и полного пакета документов</li><li>Проверка истории поездок и проживания</li><li>Подготовка к интервью: вопросы, тест, рекомендации</li><li>Сопровождение до получения ответа</li></ul></div></details><details class="svc rv" id="family" data-cat="all">
-      <summary><span class="sname">Воссоединение семьи</span><span class="sright"><span class="sprice" data-c="price_family">$2300</span><span class="chev"></span></span></summary>
-      <div class="sbody"><ul><li>Определение категории: супруги, родители или дети</li><li>Форма I-130 и дополнительные формы</li><li>Сбор и проверка доказательств родства</li><li>Пакет документов для USCIS и поддержка на всех этапах</li><li>Сопровождение до получения визы или грин-карты</li></ul></div></details><details class="svc rv" id="notary" data-cat="all">
-      <summary><span class="sname">Нотариальные услуги</span><span class="sright"><span class="sprice" data-c="price_notary">$350</span><span class="chev"></span></span></summary>
-      <div class="sbody"><ul><li>Заверение документов и подтверждение подписи</li><li>Подготовка аффидевитов</li><li>Заверение иммиграционных форм и переводов</li></ul><div class="extra">Работает лицензированный нотариус США, документы можно официально подавать в государственные органы</div></div></details>
-    </div>
+    <p class="kicker rv">Отзывы</p>
+    <h2 class="rv">Что пишут после одобрения</h2>
+    <p class="sec-lead rv">Реальные переписки с клиентами. Имена и документы закрыты</p>
   </div>
+  <div class="shots">
+    <figure><img loading="lazy" src="/.netlify/images?url=/img/otzyv-1.jpg&w=700&fit=cover" alt="Отзыв клиента: туристическая виза" onerror="this.onerror=null;this.src='/img/otzyv-1.jpg'"><figcaption>Туристическая виза · Бишкек</figcaption></figure>
+    <figure><img loading="lazy" src="/.netlify/images?url=/img/otzyv-2.jpg&w=700&fit=cover" alt="Отзыв клиента: виза одобрена" onerror="this.onerror=null;this.src='/img/otzyv-2.jpg'"><figcaption>Виза одобрена · Бишкек</figcaption></figure>
+    <figure><img loading="lazy" src="/.netlify/images?url=/img/otzyv-3.jpg&w=700&fit=cover" alt="Отзыв клиента: грин-карта" onerror="this.onerror=null;this.src='/img/otzyv-3.jpg'"><figcaption>Грин-карта · с 2021 года</figcaption></figure>
+    <figure><img loading="lazy" src="/.netlify/images?url=/img/otzyv-4.jpg&w=700&fit=cover" alt="Отзыв клиента: визы всей семье" onerror="this.onerror=null;this.src='/img/otzyv-4.jpg'"><figcaption>Визы всей семье · Ош</figcaption></figure>
+    <figure><img loading="lazy" src="/.netlify/images?url=/img/otzyv-5.jpg&w=700&fit=cover" alt="Отзыв клиента: иммиграционная виза" onerror="this.onerror=null;this.src='/img/otzyv-5.jpg'"><figcaption>Иммиграционная виза · Бишкек</figcaption></figure>
+    <figure><img loading="lazy" src="/.netlify/images?url=/img/otzyv-6.jpg&w=700&fit=cover" alt="Отзыв клиента: выигрыш грин-карты" onerror="this.onerror=null;this.src='/img/otzyv-6.jpg'"><figcaption>Грин-карта · выигрыш 2021</figcaption></figure>
+  </div>
+  <div class="wrap"><p class="hint">Нажмите на скриншот, чтобы увеличить · листайте вбок</p></div>
 </section>
 
-<section id="about" style="padding-top:24px">
+<!-- ABOUT -->
+<section id="about">
   <div class="wrap">
     <div class="about">
       <div class="album">
-        <figure class="rv"><img src="/.netlify/images?url=/img/o-mne-1.jpg&w=900&fit=cover" alt="Эльгина с семьёй" onerror="this.onerror=null;this.src='/img/o-mne-1.jpg'"><figcaption>Чикаго, всей семьёй</figcaption></figure>
-        <figure class="shift rv"><img src="/.netlify/images?url=/img/o-mne-2.jpg&w=900&fit=cover" alt="Санта-Моника с сыном" onerror="this.onerror=null;this.src='/img/o-mne-2.jpg'"><figcaption>Санта-Моника, со старшим сыном</figcaption></figure>
-        <figure class="rv"><img src="/.netlify/images?url=/img/o-mne-3.jpg&w=900&fit=cover" alt="Флорида семьёй" onerror="this.onerror=null;this.src='/img/o-mne-3.jpg'"><figcaption>Флорида, вчетвером</figcaption></figure>
-        <figure class="shift rv"><img src="/.netlify/images?url=/img/o-mne-4.jpg&w=900&fit=cover" alt="В океанариуме" onerror="this.onerror=null;this.src='/img/o-mne-4.jpg'"><figcaption>Океанариум, с младшим</figcaption></figure>
+        <figure class="rv"><img loading="lazy" src="/.netlify/images?url=/img/o-mne-1.jpg&w=900&fit=cover" alt="Эльгина с семьёй в Чикаго" onerror="this.onerror=null;this.src='/img/o-mne-1.jpg'"><figcaption>Чикаго, всей семьёй</figcaption></figure>
+        <figure class="shift rv"><img loading="lazy" src="/.netlify/images?url=/img/o-mne-2.jpg&w=900&fit=cover" alt="Санта-Моника со старшим сыном" onerror="this.onerror=null;this.src='/img/o-mne-2.jpg'"><figcaption>Санта-Моника, со старшим сыном</figcaption></figure>
+        <figure class="rv"><img loading="lazy" src="/.netlify/images?url=/img/o-mne-3.jpg&w=900&fit=cover" alt="Флорида, вся семья" onerror="this.onerror=null;this.src='/img/o-mne-3.jpg'"><figcaption>Флорида, вчетвером</figcaption></figure>
+        <figure class="shift rv"><img loading="lazy" src="/.netlify/images?url=/img/o-mne-4.jpg&w=900&fit=cover" alt="В океанариуме с младшим сыном" onerror="this.onerror=null;this.src='/img/o-mne-4.jpg'"><figcaption>Океанариум, с младшим</figcaption></figure>
       </div>
       <div>
         <p class="kicker rv">Обо мне</p>
-        <h2 class="rv">Я прошла <em>этот путь сама</em></h2>
+        <h2 class="rv">Я прошла этот путь сама</h2>
         <p class="rv" data-c="about_p1">Переехала в США с семьёй, разобралась в системе изнутри и уже четыре года помогаю другим: визы, грин-карты, переезд с детьми</p>
         <p class="rv" data-c="about_p2">Знаю, как страшно подавать документы, когда на кону сбор в $185 и отказ в паспорте. Поэтому объясняю каждый шаг простым языком и не обещаю того, что зависит не от меня</p>
+        <div class="chips rv"><span>Сама езжу по визам: шенген, Корея, ОАЭ</span><span>В команде паралегал и нотариус США</span></div>
+        <div class="press rv">
+          <p class="kicker">Писали обо мне</p>
+          <b>Office</b>
+          <a href="https://www.instagram.com/p/C2C_NffMgYp/" target="_blank" rel="noopener">Как правильно заполнить анкету на Green Card ↗</a>
+        </div>
         <a class="btn ghost rv" href="#contact">Задать вопрос</a>
       </div>
     </div>
   </div>
-</section>
-
-<section style="padding-top:6px;padding-bottom:0">
-  <div class="wrap">
-    <div class="press rv">
-      <p class="kicker">Писали обо мне</p>
-      <div class="pitem">
-        <div>
-          <b>Office</b>
-          <span>Медиа для профессионалов и руководителей</span>
-        </div>
-        <a href="https://www.instagram.com/p/C2C_NffMgYp/" target="_blank" rel="noopener">Как правильно заполнить анкету на Green Card ↗</a>
-      </div>
-    </div>
+  <div class="wrap raillbl"><p class="kicker">Визы, которыми пользуюсь сама</p></div>
+  <div class="rail">
+    <figure><img loading="lazy" src="/.netlify/images?url=/img/evropa.jpg&w=700&fit=cover" alt="Париж" onerror="this.onerror=null;this.src='/img/evropa.jpg'"><figcaption>Париж · шенген</figcaption></figure>
+    <figure><img loading="lazy" src="/.netlify/images?url=/img/poezdka-islandiya.jpg&w=700&fit=cover" alt="Исландия" onerror="this.onerror=null;this.src='/img/poezdka-islandiya.jpg'"><figcaption>Исландия · шенген</figcaption></figure>
+    <figure><img loading="lazy" src="/.netlify/images?url=/img/aziya.jpg&w=700&fit=cover" alt="Сеул" onerror="this.onerror=null;this.src='/img/aziya.jpg'"><figcaption>Сеул · виза в Корею</figcaption></figure>
+    <figure><img loading="lazy" src="/.netlify/images?url=/img/poezdka-dubai.jpg&w=700&fit=cover" alt="Дубай" onerror="this.onerror=null;this.src='/img/poezdka-dubai.jpg'"><figcaption>Дубай · виза ОАЭ</figcaption></figure>
+    <figure><img loading="lazy" src="/.netlify/images?url=/img/ssha.jpg&w=700&fit=cover" alt="Лос-Анджелес" onerror="this.onerror=null;this.src='/img/ssha.jpg'"><figcaption>Лос-Анджелес · виза США</figcaption></figure>
+    <figure><img loading="lazy" src="/.netlify/images?url=/img/poezdka-chikago.jpg&w=700&fit=cover" alt="Чикаго" onerror="this.onerror=null;this.src='/img/poezdka-chikago.jpg'"><figcaption>Чикаго · дом</figcaption></figure>
   </div>
 </section>
 
-<section style="padding-top:34px">
+<!-- COURSE BANNER -->
+<section style="padding-top:0">
   <div class="wrap">
     <div class="course rv">
-      <img src="/.netlify/images?url=/img/kurs-fon.jpg&w=900&fit=cover" alt="Курс «Визовый специалист»" onerror="this.onerror=null;this.src='/img/kurs-fon.jpg'">
+      <img loading="lazy" src="/.netlify/images?url=/img/kurs-fon.jpg&w=1400&fit=cover" alt="" onerror="this.onerror=null;this.src='/img/kurs-fon.jpg'">
       <div class="inner">
-        <h3>Курс «Визовый специалист»</h3>
-        <p>Обучаю профессии с нуля и помогаю с первыми двумя клиентами от А до Я. Программа, цена и условия рассрочки на странице курса</p>
-        <a class="btn" href="#course">Подробнее о курсе</a>
+        <p class="kicker">Обучение профессии</p>
+        <h2>Курс «Визовый специалист»</h2>
+        <p>Обучаю профессии с нуля и помогаю провести первых двух клиентов от А до Я.</p>
+        <div class="cfacts">
+          <div><b>1,5 месяца</b><span>длительность</span></div>
+          <div><b>2 раза</b><span>в неделю онлайн</span></div>
+          <div><b data-c="price_course">$1790</b><span>можно в рассрочку</span></div>
+        </div>
+        <a class="btn light" href="#course">Подробнее о курсе</a>
       </div>
     </div>
   </div>
 </section>
 
-<section style="padding-top:26px">
-  <div class="wrap">
-    <div class="band rv">
-      <div class="txt">
-        <h3>Рассрочка Мбанк на любую услугу</h3>
-        <p>Можно оплатить частями, для всех визовых услуг, без ограничений</p>
-      </div>
-      <a class="btn" href="#contact" data-c="link_mbank">Оформить рассрочку</a>
-    </div>
-  </div>
-</section>
-
-<section id="faq">
-  <div class="wrap">
+<!-- FAQ -->
+<section id="faq" class="white">
+  <div class="wrap narrow">
     <p class="kicker rv">Вопросы</p>
-    <h2 class="rv">Часто <em>спрашивают</em></h2>
-    <details class="faq rv"><summary>Что делать, если мне уже отказали в визе?</summary><p data-c="faq_a1">Отказ не закрывает дорогу: подаваться можно снова. На консультации разберём причину отказа и решим, что менять в кейсе</p></details>
-    <details class="faq rv"><summary>Какие документы нужно подготовить?</summary><p data-c="faq_a2">Набор зависит от типа визы и вашей ситуации. Список я даю после разбора случая, чтобы вы не собирали лишнее</p></details>
-    <details class="faq rv"><summary>Чем отличается работа со мной и с моей ученицей?</summary><p data-c="faq_a3">Объём работы одинаковый. Ученица ведёт кейс сама, я проверяю его перед подачей. За счёт этого цена ниже</p></details>
-    <details class="faq rv"><summary>Какие расходы будут кроме вашей услуги?</summary><p data-c="faq_a4">Консульские и сервисные сборы, страховка, для некоторых виз медосмотр. Все суммы указаны внутри каждой услуги</p></details>
-  </div>
-</section>
-
-<section style="padding-top:6px;padding-bottom:26px">
-  <div class="wrap">
-    <div class="igband rv">
-      <div>
-        <p class="kicker">Instagram</p>
-        <h3>Разбираю визовые случаи каждый день</h3>
-        <p class="igtext">Правила меняются часто. В блоге показываю, что происходит с визами прямо сейчас, разбираю отказы и рассказываю про жизнь в США</p>
-      </div>
-      <a class="btn" href="https://www.instagram.com/elgina_usa/" data-c="link_instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.4"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.4" cy="6.6" r="1.15" fill="currentColor" stroke="none"/></svg> Открыть @elgina_usa</a>
+    <h2 class="rv" style="margin-bottom:24px">Частые вопросы</h2>
+    <div class="accs">
+      <details class="acc" open><summary>Что делать, если мне уже отказали в визе?</summary><p data-c="faq_a1">Отказ не закрывает дорогу: подаваться можно снова. На консультации разберём причину отказа и решим, что менять в кейсе</p></details>
+      <details class="acc"><summary>Какие документы нужно подготовить?</summary><p data-c="faq_a2">Набор зависит от типа визы и вашей ситуации. Список я даю после разбора случая, чтобы вы не собирали лишнее</p></details>
+      <details class="acc"><summary>Чем отличается работа со мной и с моей ученицей?</summary><p data-c="faq_a3">Объём работы одинаковый. Ученица ведёт кейс сама, я проверяю его перед подачей. За счёт этого цена ниже</p></details>
+      <details class="acc"><summary>Какие расходы будут кроме вашей услуги?</summary><p data-c="faq_a4">Консульские и сервисные сборы, страховка, для некоторых виз медосмотр. Все суммы указаны в карточке каждой услуги</p></details>
+      <details class="acc"><summary>Можно ли оплатить частями?</summary><p>Да, через рассрочку Мбанк — на любую визовую услугу, без ограничений</p></details>
     </div>
   </div>
 </section>
 
-<section id="contact" style="padding-top:14px">
+<!-- CONTACT -->
+<section id="contact">
   <div class="wrap">
-    <div class="contactgrid">
-      <img class="rv" src="/.netlify/images?url=/img/portret.jpg&w=900&fit=cover" alt="Эльгина" onerror="this.onerror=null;this.src='/img/portret.jpg'">
+    <div class="contact">
+      <img class="rv" loading="lazy" src="/.netlify/images?url=/img/portret.jpg&w=900&fit=cover" alt="Эльгина" onerror="this.onerror=null;this.src='/img/portret.jpg'">
       <div>
         <p class="kicker rv">Контакты</p>
-        <h2 class="rv">Напишите <em>мне</em></h2>
-        <p class="sec-lead rv">Расскажите, куда собираетесь и какая у вас ситуация — отвечу, реально ли это в вашем случае и сколько будет стоить</p>
-        <div class="social rv">
-          <a class="btn" href="#contact" data-c="link_telegram"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.9 19c-.2 1-.8 1.3-1.7.8l-4.6-3.4-2.2 2.1c-.3.3-.5.5-1 .5l.4-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.3 12.5 1.7 11c-1-.3-1-1 .2-1.5l18.7-7.2c.8-.3 1.5.2 1.3 2z"/></svg> Telegram</a>
-          <a class="btn ghost" href="https://www.instagram.com/elgina_usa/" data-c="link_instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.4"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.4" cy="6.6" r="1.15" fill="currentColor" stroke="none"/></svg> Instagram</a>
+        <h2 class="rv">Напишите мне</h2>
+        <p class="rv">Расскажите, куда собираетесь и какая у вас ситуация — отвечу, реально ли это в вашем случае и сколько будет стоить</p>
+        <div class="tip rv"><b>Что написать:</b> страна, тип визы, ваше гражданство и были ли отказы раньше.</div>
+        <div class="btns rv">
+          <a class="btn" href="#contact" data-c="link_telegram"><span style="display:inline-flex;gap:10px;align-items:center"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.9 19c-.2 1-.8 1.3-1.7.8l-4.6-3.4-2.2 2.1c-.3.3-.5.5-1 .5l.4-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.3 12.5 1.7 11c-1-.3-1-1 .2-1.5l18.7-7.2c.8-.3 1.5.2 1.3 2z"/></svg>Написать в Telegram</span><span aria-hidden="true">→</span></a>
+          <a class="btn ghost" href="https://www.instagram.com/elgina_usa/" data-c="link_instagram" target="_blank" rel="noopener"><span style="display:inline-flex;gap:10px;align-items:center"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.4"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.4" cy="6.6" r="1.15" fill="currentColor" stroke="none"/></svg>Instagram @elgina_usa</span><span aria-hidden="true">→</span></a>
         </div>
+        <p class="small rv">В Instagram каждый день разбираю визовые случаи и рассказываю, что меняется в правилах.</p>
       </div>
     </div>
   </div>
@@ -538,8 +584,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 40px;font-size:13px;color
   <div class="wrap">
     <div class="fgrid">
       <div>
-        <div class="mark">Эльгина</div>
-        <p class="fsub">Визовый специалист<br>Чикаго, США</p>
+        <a class="mark" href="#top"><b>Elgina Visa</b><span>Визовый специалист · Чикаго, США</span></a>
         <div class="fsoc">
           <a class="iconbtn" href="#contact" data-c="link_telegram" aria-label="Telegram"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.9 19c-.2 1-.8 1.3-1.7.8l-4.6-3.4-2.2 2.1c-.3.3-.5.5-1 .5l.4-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.3 12.5 1.7 11c-1-.3-1-1 .2-1.5l18.7-7.2c.8-.3 1.5.2 1.3 2z"/></svg></a>
           <a class="iconbtn" href="https://www.instagram.com/elgina_usa/" data-c="link_instagram" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.4"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.4" cy="6.6" r="1.15" fill="currentColor" stroke="none"/></svg></a>
@@ -549,9 +594,9 @@ footer{border-top:1px solid var(--line);padding:36px 0 40px;font-size:13px;color
         <h4>Разделы</h4>
         <ul>
           <li><a href="#services">Услуги и цены</a></li>
-          <li><a href="#para">Услуги паралегала</a></li>
-          <li><a href="#about">Обо мне</a></li>
+          <li><a href="#how">Как работаю</a></li>
           <li><a href="#reviews">Отзывы</a></li>
+          <li><a href="#about">Обо мне</a></li>
           <li><a href="#faq">Частые вопросы</a></li>
         </ul>
       </div>
@@ -561,7 +606,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 40px;font-size:13px;color
           <li><a href="#services">США</a></li>
           <li><a href="#services">Европа, шенген</a></li>
           <li><a href="#services">Азия и медтуризм</a></li>
-          <li><a href="#services">Грин-карта</a></li>
+          <li><a href="#services">Грин-карта и гражданство</a></li>
           <li><a href="#course">Курс «Визовый специалист»</a></li>
         </ul>
       </div>
@@ -578,30 +623,30 @@ footer{border-top:1px solid var(--line);padding:36px 0 40px;font-size:13px;color
   </div>
 </footer>
 
-<div class="sticky"><a class="btn wide" href="#contact">Записаться на консультацию</a></div>
+<div class="sticky"><a class="btn wide" href="#contact">Записаться на консультацию — $50</a></div>
 </div><!-- /page-main -->
 
+<!-- ===== COURSE PAGE ===== -->
 <div class="page" id="course">
 <nav class="nav">
   <div class="wrap">
-    <a class="mark" href="#main">Эльгина</a>
+    <a class="mark" href="#main"><b>Elgina Visa</b><span>Курс «Визовый специалист»</span></a>
     <a class="back" href="#main">← Визовые услуги</a>
   </div>
 </nav>
 
-<header class="hero">
+<header class="chero">
   <div class="wrap narrow">
-    <p class="eyebrow">Обучение профессии</p>
-    <h1>Курс <em>«Визовый специалист»</em></h1>
+    <span class="pill">Обучение профессии</span>
+    <h1>Курс «Визовый специалист»</h1>
     <p class="lead">Учу работать с визами с нуля: от анкеты до собеседования в консульстве. После курса помогаю с первыми двумя клиентами от начала и до конца</p>
     <div class="pricebox"><b data-c="price_course">$1790</b><span>можно в рассрочку</span></div><br>
     <a class="btn" href="#course-contact">Записаться на курс</a>
   </div>
 </header>
 
-<div class="heroshot"><img class="main" fetchpriority="high" src="/.netlify/images?url=/img/grin-karta.jpg&w=900&fit=cover" alt="Эльгина" onerror="this.onerror=null;this.src='/img/grin-karta.jpg'"></div>
-
-<div class="wrap" style="margin-top:34px">
+<div class="wrap">
+  <img class="cimg" src="/.netlify/images?url=/img/grin-karta.jpg&w=1400&fit=cover" alt="Эльгина" onerror="this.onerror=null;this.src='/img/grin-karta.jpg'">
   <div class="facts">
     <div class="fact"><b>1,5 месяца</b><span>длительность</span></div>
     <div class="fact"><b>2 раза</b><span>в неделю</span></div>
@@ -611,19 +656,28 @@ footer{border-top:1px solid var(--line);padding:36px 0 40px;font-size:13px;color
 </div>
 
 <section>
-  <div class="wrap">
+  <div class="wrap narrow">
     <p class="kicker">Программа</p>
-    <h2>Что <em>изучаем</em></h2>
-    <p class="sec-lead">Восемь блоков, после каждого практика на реальных случаях</p>
-    <details class="svc"><summary><span class="sname">Туристическая виза в США</span><span class="sright"><span class="chev"></span></span></summary><div class="sbody"><p class="mtext">Полный цикл: оценка шансов, кейс, анкета DS-160, запись и подготовка к интервью</p></div></details><details class="svc"><summary><span class="sname">Студенческая виза в США</span><span class="sright"><span class="chev"></span></span></summary><div class="sbody"><p class="mtext">Подбор учебного заведения, Application form, форма I-20, налог SEVIS</p></div></details><details class="svc"><summary><span class="sname">Шенгенская виза в Европу</span><span class="sright"><span class="chev"></span></span></summary><div class="sbody"><p class="mtext">Анкета, брони, страховка, запись в консульство, подготовка к собеседованию</p></div></details><details class="svc"><summary><span class="sname">Иммиграционная виза через грин-карту</span><span class="sright"><span class="chev"></span></span></summary><div class="sbody"><p class="mtext">Работа с победителями лотереи: DS-260, документы, сопровождение до конца</p></div></details><details class="svc"><summary><span class="sname">Визы в Китай, Корею и Японию</span><span class="sright"><span class="chev"></span></span></summary><div class="sbody"><p class="mtext">Требования каждой страны, пакеты документов, визовые центры</p></div></details><details class="svc"><summary><span class="sname">Смена статуса в США</span><span class="sright"><span class="chev"></span></span></summary><div class="sbody"><p class="mtext">Переход с туристической визы на студенческую</p></div></details><details class="svc"><summary><span class="sname">Медицинский туризм в Корее</span><span class="sright"><span class="chev"></span></span></summary><div class="sbody"><p class="mtext">Подбор клиники, программа чекапа, сопровождение и переводчик</p></div></details><details class="svc"><summary><span class="sname">Домашние задания</span><span class="sright"><span class="chev"></span></span></summary><div class="sbody"><p class="mtext">После каждого блока практика на реальных случаях, я проверяю</p></div></details>
+    <h2>Что изучаем</h2>
+    <p class="sec-lead">Восемь блоков, после каждого — практика на реальных случаях</p>
+    <div class="accs">
+      <details class="acc"><summary>Туристическая виза в США</summary><p>Полный цикл: оценка шансов, кейс, анкета DS-160, запись и подготовка к интервью</p></details>
+      <details class="acc"><summary>Студенческая виза в США</summary><p>Подбор учебного заведения, Application form, форма I-20, налог SEVIS</p></details>
+      <details class="acc"><summary>Шенгенская виза в Европу</summary><p>Анкета, брони, страховка, запись в консульство, подготовка к собеседованию</p></details>
+      <details class="acc"><summary>Иммиграционная виза через грин-карту</summary><p>Работа с победителями лотереи: DS-260, документы, сопровождение до конца</p></details>
+      <details class="acc"><summary>Визы в Китай, Корею и Японию</summary><p>Требования каждой страны, пакеты документов, визовые центры</p></details>
+      <details class="acc"><summary>Смена статуса в США</summary><p>Переход с туристической визы на студенческую</p></details>
+      <details class="acc"><summary>Медицинский туризм в Корее</summary><p>Подбор клиники, программа чекапа, сопровождение и переводчик</p></details>
+      <details class="acc"><summary>Домашние задания</summary><p>После каждого блока практика на реальных случаях, я проверяю</p></details>
+    </div>
   </div>
 </section>
 
-<section style="padding-top:10px">
+<section style="padding-top:0">
   <div class="wrap">
     <p class="kicker">Кому подходит</p>
-    <h2>Для кого <em>этот курс</em></h2>
-    <div class="who">
+    <h2 style="margin-bottom:24px">Для кого этот курс</h2>
+    <div class="whofor">
       <div class="wcard"><h3>Мамам в декрете</h3><p>Работа полностью удалённая: не нужно ездить в офис, можно совмещать с детьми и вести клиентов из дома</p></div>
       <div class="wcard"><h3>Тем, кто ищет профессию</h3><p>Не нужен диплом юриста. Нужны внимательность к документам, аккуратность и готовность разбираться</p></div>
       <div class="wcard"><h3>Тем, кто уже помогает знакомым</h3><p>Если вы уже заполняли анкеты друзьям, курс превратит это в систему и в источник дохода</p></div>
@@ -631,25 +685,25 @@ footer{border-top:1px solid var(--line);padding:36px 0 40px;font-size:13px;color
   </div>
 </section>
 
-<section style="padding-top:10px">
+<section style="padding-top:0">
   <div class="wrap">
     <div class="honest">
       <p class="kicker">Честно</p>
-      <h2>Что курс <em>не обещает</em></h2>
+      <h2>Что курс не обещает</h2>
       <ul>
         <li>Я не гарантирую конкретный доход. Сколько вы будете зарабатывать, зависит от того, сколько клиентов найдёте и как будете работать</li>
         <li>Клиентов не выдаю списком. Помогаю провести первых двух от начала до конца, дальше вы ищете сами</li>
         <li>Это не юридическое образование. Визовый специалист готовит документы, но не оказывает юридических услуг и не заменяет адвоката</li>
-        <li>Одобрение визы всегда решает консул. Наша работа сделать кейс сильным, а не пообещать результат</li>
+        <li>Одобрение визы всегда решает консул. Наша работа — сделать кейс сильным, а не пообещать результат</li>
       </ul>
     </div>
   </div>
 </section>
 
-<section id="course-reviews" style="padding-top:20px">
+<section id="course-reviews" style="padding-top:0">
   <div class="wrap">
     <p class="kicker">Отзывы учениц</p>
-    <h2>Что пишут <em>после курса</em></h2>
+    <h2>Что пишут после курса</h2>
     <p class="sec-lead">Реальные переписки, имена закрыты</p>
   </div>
   <div class="shots">
@@ -658,15 +712,15 @@ footer{border-top:1px solid var(--line);padding:36px 0 40px;font-size:13px;color
   </div>
 </section>
 
-<section id="course-contact" style="padding-top:20px">
+<section id="course-contact" style="padding-top:0">
   <div class="wrap narrow">
     <div class="cta-band">
       <p class="kicker">Записаться</p>
-      <h2>Начнём <em>с разговора</em></h2>
-      <p class="sec-lead" style="margin:0 auto 0">Напишите мне, расскажу про ближайший поток и отвечу на вопросы. Если увижу, что курс вам не подходит, скажу прямо</p>
-      <div class="social">
-        <a class="btn" href="#course-contact" data-c="link_telegram"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.9 19c-.2 1-.8 1.3-1.7.8l-4.6-3.4-2.2 2.1c-.3.3-.5.5-1 .5l.4-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.3 12.5 1.7 11c-1-.3-1-1 .2-1.5l18.7-7.2c.8-.3 1.5.2 1.3 2z"/></svg> Telegram</a>
-        <a class="btn ghost" href="https://www.instagram.com/elgina_usa/" data-c="link_instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.4"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.4" cy="6.6" r="1.15" fill="currentColor" stroke="none"/></svg> Instagram</a>
+      <h2>Начнём с разговора</h2>
+      <p class="sec-lead">Напишите мне, расскажу про ближайший поток и отвечу на вопросы. Если увижу, что курс вам не подходит, скажу прямо</p>
+      <div class="ctas">
+        <a class="btn" href="#course-contact" data-c="link_telegram">Telegram</a>
+        <a class="btn ghost" href="https://www.instagram.com/elgina_usa/" data-c="link_instagram" target="_blank" rel="noopener">Instagram</a>
       </div>
     </div>
   </div>
@@ -675,8 +729,8 @@ footer{border-top:1px solid var(--line);padding:36px 0 40px;font-size:13px;color
 <footer>
   <div class="wrap">
     <a href="#main">← Вернуться к визовым услугам</a><br><br>
-    Эльгина · Визовый специалист, Чикаго<br>
-    Курс обучает подготовке документов и работе с визовыми заявлениями. Это не юридическое образование и не лицензия на оказание юридических услуг
+    Elgina Visa · Визовый специалист, Чикаго<br>
+    <span style="color:#A9B8CC">Курс обучает подготовке документов и работе с визовыми заявлениями. Это не юридическое образование и не лицензия на оказание юридических услуг</span>
   </div>
 </footer>
 
@@ -684,8 +738,6 @@ footer{border-top:1px solid var(--line);padding:36px 0 40px;font-size:13px;color
 </div><!-- /page-course -->
 
 <div class="lightbox" id="lb" hidden><img id="lbimg" src="" alt=""></div>
-
-
 
 <script src="content.js"></script>
 <script>
@@ -702,6 +754,33 @@ footer{border-top:1px solid var(--line);padding:36px 0 40px;font-size:13px;color
     });
   }
 })();
+
+/* service filters */
+(function(){
+  var grid = document.getElementById('grid'); if (!grid) return;
+  var cards = grid.querySelectorAll('.card');
+  var tabs = document.querySelectorAll('.tab');
+  var segs = document.querySelectorAll('.seg button');
+  var empty = document.getElementById('empty');
+  var note = document.getElementById('note-student');
+  var cat = 'all', who = 'me';
+  function apply(){
+    var n = 0;
+    cards.forEach(function(el){
+      var ok = el.getAttribute('data-who') === who && (cat === 'all' || el.getAttribute('data-cat') === cat);
+      el.hidden = !ok; if (ok) n++;
+    });
+    empty.hidden = n > 0;
+    note.hidden = who !== 'student';
+    tabs.forEach(function(t){ t.setAttribute('aria-pressed', t.getAttribute('data-cat') === cat ? 'true' : 'false'); });
+    segs.forEach(function(s){ s.setAttribute('aria-pressed', s.getAttribute('data-who') === who ? 'true' : 'false'); });
+  }
+  tabs.forEach(function(t){ t.addEventListener('click', function(){ cat = t.getAttribute('data-cat'); apply(); }); });
+  segs.forEach(function(s){ s.addEventListener('click', function(){ who = s.getAttribute('data-who'); apply(); }); });
+  document.getElementById('show-mine').addEventListener('click', function(){ who = 'me'; apply(); });
+  apply();
+})();
+
 (function(){
   window.addEventListener('hashchange',function(){
     var h=(location.hash||'').replace('#','');
@@ -709,7 +788,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 40px;font-size:13px;color
   });
   var lb=document.getElementById('lb'), lbimg=document.getElementById('lbimg');
   document.querySelectorAll('.shots img').forEach(function(im){
-    im.addEventListener('click',function(){lbimg.src=im.src;lb.hidden=false});
+    im.addEventListener('click',function(){lbimg.src=im.src;lbimg.alt=im.alt;lb.hidden=false});
   });
   lb.addEventListener('click',function(){lb.hidden=true;lbimg.src=''});
   document.addEventListener('keydown',function(e){if(e.key==='Escape') lb.hidden=true});
@@ -723,3 +802,5 @@ footer{border-top:1px solid var(--line);padding:36px 0 40px;font-size:13px;color
   els.forEach(function(e,i){e.style.transitionDelay=(i%4)*60+'ms';io.observe(e)});
 })();
 </script>
+</body>
+</html>
